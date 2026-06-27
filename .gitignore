@@ -1,0 +1,11 @@
+# Generated Rocq files — regenerate with: python provenance/materialize.py
+v/
+
+# coqc / CSDP build artifacts and caches
+*.vo
+*.vos
+*.vok
+*.glob
+*.aux
+*.cache
+.*.cache
